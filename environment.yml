@@ -1,0 +1,42 @@
+# Conda environment for this code. Create it with:
+#   conda env create -f environment.yml
+#
+# Targets x86_64 Linux with NVIDIA CUDA GPUs. vLLM pulls its own CUDA-matched torch build, so torch is
+# not pinned separately. cuda-compiler and cuda-libraries-dev provide nvcc and cuRAND, which vLLM 0.25.1
+# needs to JIT-compile its sampling kernel; their version matches torch 2.11.0+cu130.
+name: mas_hal
+channels:
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - nvidia::cuda-compiler=13.0.3.*
+  - nvidia::cuda-libraries-dev=13.0.3.*
+  - pip:
+      - numpy
+      - pandas
+      - scipy
+      - networkx
+      - matplotlib
+      - scikit-learn
+      - datasets
+      - huggingface_hub
+      - transformers
+      - accelerate
+      - peft==0.21.1   # VersaPRM LoRA adapter
+      - bitsandbytes
+      - sentence-transformers
+      - faiss-cpu
+      - rank_bm25
+      - openai        # LocalClient talks to vLLM via the OpenAI chat-completions SDK
+      - ollama
+      - vllm==0.25.1
+      # Math-answer extraction and equivalence. The [antlr4_13_2] extra pins the antlr runtime that
+      # latex2sympy2_extended's parser was built against.
+      - math-verify[antlr4_13_2]
+      - pytest
+      - tqdm
+      - python-dotenv
+      - pyyaml

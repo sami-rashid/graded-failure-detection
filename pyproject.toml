@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mas_hal"
+version = "0.0.1"
+description = "Graded failure detection for LLM multi-agent systems: detectors, interventions and the predicted-error model."
+requires-python = ">=3.11"
+# Runtime dependencies are managed through environment.yml (conda + pip). This pyproject
+# exists only so `pip install -e .` makes `import mas_hal` importable.
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["mas_hal*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
