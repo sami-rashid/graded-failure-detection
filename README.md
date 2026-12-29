@@ -2,6 +2,7 @@
 
 Code for the paper *How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems*
 by Sami Rashid, Md Akil Raihan Iftee, AKM Mahbubur Rahman and Sajib Mistry (accepted at AAMAS 2027).
+Paper: [arXiv:2612.42216](https://arxiv.org/abs/2612.42216)
 
 ## What the paper asks
 
