@@ -2,7 +2,8 @@
 
 Code for the paper *How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems*
 by Sami Rashid, Md Akil Raihan Iftee, AKM Mahbubur Rahman and Sajib Mistry (accepted at AAMAS 2027).
-Paper: [arXiv:2612.42216](https://arxiv.org/abs/2612.42216)
+
+**Paper:** [arXiv:2612.42216](https://arxiv.org/abs/2612.42216) ([PDF](https://arxiv.org/pdf/2612.42216))
 
 ## What the paper asks
 
@@ -97,6 +98,21 @@ docstring gives its exact command line. Outputs go to `results/`.
    - rechecks of saved redraws: `p4r4_recheck_messages.py`, then `p4r2_score.py` on that file, then `p4r4_recheck_judge_merge.py`;
    - predictions: `p4r4_predict.py`;
    - measured error: `run_p4r5_live.py`.
+
+## Citation
+
+```bibtex
+@article{rashid2026detector,
+  title         = {How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems},
+  author        = {Rashid, Sami and Iftee, Md Akil Raihan and Rahman, AKM Mahbubur and Mistry, Sajib},
+  journal       = {arXiv preprint arXiv:2612.42216},
+  year          = {2026},
+  eprint        = {2612.42216},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.MA},
+  note          = {Accepted at AAMAS 2027}
+}
+```
 
 ## License
 
