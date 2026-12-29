@@ -67,3 +67,5 @@
 !/scripts/p3r5a_flag_replay.py
 !/scripts/p3diag_replay_reject.py
 !/LICENSE
+!/assets/
+!/assets/*.png
